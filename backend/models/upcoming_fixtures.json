@@ -1,0 +1,21 @@
+{
+  "refreshed_at": "2026-05-13T21:37:28.807534+00:00",
+  "model_version": "20260513-213257",
+  "fixtures": [
+    {
+      "date": "2026-05-13",
+      "time": "20:00",
+      "home_team": "Man City",
+      "away_team": "Crystal Palace",
+      "predicted": "D",
+      "predicted_label": "Draw",
+      "probabilities": {
+        "home_win": 0.3021769733886179,
+        "draw": 0.6638555022924122,
+        "away_win": 0.03396752012801832
+      },
+      "confidence": 0.6638555022924122,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR
+12/08/23,Nott'm Forest,Aston Villa,1,1,D
+12/08/23,Everton,Luton,0,3,A
+12/08/23,Sheffield United,Liverpool,3,1,H
+12/08/23,West Ham,Burnley,2,0,H
+13/08/23,Burnley,Newcastle,1,2,A
+13/08/23,Nott'm Forest,Brighton,2,1,H
+13/08/23,Nott'm Forest,Tottenham,0,1,A
+13/08/23,Man United,Fulham,1,2,A
+14/08/23,Chelsea,Newcastle,1,4,A
+14/08/23,Everton,Tottenham,1,2,A
+19/08/23,Newcastle,Tottenham,1,1,D
+19/08/23,Brighton,Bournemouth,0,3,A
+19/08/23,Everton,Brighton,3,0,H
+19/08/23,Luton,Man City,2,2,D
+20/08/23,West Ham,Arsenal,1,2,A
+20/08/23,Burnley,Sheffield United,4,0,H
+20/08/23,Fulham,Liverpool,2,1,H
+20/08/23,Newcastle,Man City,1,2,A
+21/08/23,Nott'm Forest,Arsenal,4,1,H
+21/08/23,Sheffield United,Brentford,0,2,A
+26/08/23,Tottenham,Brentford,3,1,H
+26/08/23,Wolves,Brighton,0,2,A
+26/08/23,Wolves,Brentford,1,2,A
+26/08/23,Brentford,Wolves,0,0,D
+27/08/23,Wolves,Chelsea,0,2,A
+27/08/23,Aston Villa,Bournemouth,4,1,H
+27/08/23,Brighton,Sheffield United,2,0,H
+27/08/23,Sheffield United,Newcastle,0,1,A
+28/08/23,Fulham,Crystal Palace,3,0,H
+28/08/23,Fulham,Newcastle,2,2,D
+02/09/23,Crystal Palace,West Ham,0,1,A
+02/09/23,Bournemouth,Chelsea,0,1,A
+02/09/23,Crystal Palace,Luton,3,0,H
+02/09/23,Crystal Palace,Sheffield United,1,2,A
+03/09/23,Nott'm Forest,Chelsea,1,2,A
+03/09/23,Brighton,Fulham,1,1,D
+03/09/23,Aston Villa,Nott'm Forest,2,2,D
+03/09/23,Fulham,Burnley,1,0,H
+04/09/23,Chelsea,Bournemouth,1,0,H
+04/09/23,Crystal Palace,Newcastle,2,1,H
+09/09/23,Wolves,Bournemouth,4,1,H
+09/09/23,Liverpool,Luton,1,1,D
+09/09/23,Wolves,Aston Villa,2,3,A
+09/09/23,Luton,Arsenal,0,2,A
+10/09/23,Wolves,Newcastle,2,1,H
+10/09/23,Man City,Luton,1,0,H
+10/09/23,Brentford,Liverpool,0,1,A
+10/09/23,Crystal Palace,Bournemouth,2,0,H
+11/09/23,Liverpool,Burnley,3,1,H
+11/09/23,Man United,Sheffield United,2,1,H
+16/09/23,Newcastle,Arsenal,1,2,A
+16/09/23,Aston Villa,Man City,1,0,H
+16/09/23,Burnley,Fulham,2,2,D
+16/09/23,Nott'm Forest,Brentford,2,2,D
+17/09/23,Arsenal,Chelsea,0,1,A
+17/09/23,Brighton,Arsenal,1,2,A
+17/09/23,Sheffield United,Tottenham,0,1,A
+17/09/23,Man United,Crystal Palace,4,1,H
+18/09/23,Crystal Palace,Wolves,1,1,D
+18/09/23,West Ham,Liverpool,0,1,A
+23/09/23,Tottenham,Arsenal,1,2,A
+23/09/23,Newcastle,Luton,1,1,D
+23/09/23,Liverpool,Arsenal,0,1,A
+23/09/23,Luton,West Ham,0,1,A
+24/09/23,Nott'm Forest,Crystal Palace,3,0,H
+24/09/23,Man City,Everton,3,1,H
+24/09/23,Liverpool,Tottenham,0,1,A
+24/09/23,Arsenal,Nott'm Forest,1,1,D
+25/09/23,Chelsea,Man United,1,0,H
+25/09/23,Tottenham,Sheffield United,2,0,H
+30/09/23,Newcastle,Wolves,1,1,D
+30/09/23,Sheffield United,Luton,1,0,H
+30/09/23,Chelsea,Man City,2,1,H
+30/09/23,Everton,Crystal Palace,1,0,H
+01/10/23,Burnley,Wolves,2,0,H
+01/10/23,Crystal Palace,Aston Villa,0,1,A
+01/10/23,Tottenham,Bournemouth,2,0,H
+01/10/23,Crystal Palace,Everton,1,2,A
+02/10/23,Bournemouth,Brighton,0,1,A
+02/10/23,Chelsea,Sheffield United,0,1,A
+07/10/23,Liverpool,Nott'm Forest,2,0,H
+07/10/23,Burnley,Brighton,1,2,A
+07/10/23,Aston Villa,Luton,0,1,A
+07/10/23,Wolves,Nott'm Forest,1,0,H
+08/10/23,Aston Villa,Arsenal,0,0,D
+08/10/23,Everton,Fulham,2,1,H
+08/10/23,Man City,Crystal Palace,3,3,D
+08/10/23,Man City,Arsenal,1,4,A
+09/10/23,Fulham,Man United,2,2,D
+09/10/23,Bournemouth,Arsenal,2,1,H
+14/10/23,Man City,Liverpool,1,0,H
+14/10/23,Bournemouth,West Ham,0,0,D
+14/10/23,Fulham,Wolves,4,2,H
+14/10/23,West Ham,Bournemouth,3,0,H
+15/10/23,Bournemouth,Man City,1,1,D
+15/10/23,Man United,Newcastle,2,0,H
+15/10/23,Arsenal,Man City,2,0,H
+15/10/23,Man United,Tottenham,2,0,H
+16/10/23,West Ham,Fulham,1,2,A
+16/10/23,Brentford,Crystal Palace,1,0,H
+21/10/23,Luton,Liverpool,0,1,A
+21/10/23,Burnley,Luton,0,0,D
+21/10/23,Luton,Sheffield United,1,0,H
+21/10/23,Man United,Brighton,0,4,A
+22/10/23,Everton,Aston Villa,1,3,A
+22/10/23,Arsenal,Tottenham,0,1,A
+22/10/23,Man City,Nott'm Forest,3,1,H
+22/10/23,Chelsea,West Ham,3,3,D
+23/10/23,Brentford,Bournemouth,1,1,D
+23/10/23,Arsenal,Liverpool,0,0,D
+28/10/23,Luton,Bournemouth,0,2,A
+28/10/23,Wolves,Crystal Palace,1,1,D
+28/10/23,Everton,Brentford,3,1,H
+28/10/23,Liverpool,Fulham,2,2,D
+29/10/23,Man City,Brighton,2,1,H
+29/10/23,Nott'm Forest,Luton,2,0,H
+29/10/23,Arsenal,Newcastle,0,0,D
+29/10/23,Tottenham,Burnley,2,1,H
+30/10/23,Aston Villa,West Ham,0,2,A
+30/10/23,Chelsea,Brighton,0,1,A
+04/11/23,Bournemouth,Burnley,0,3,A
+04/11/23,Bournemouth,Brentford,1,2,A
+04/11/23,West Ham,Aston Villa,0,1,A
+04/11/23,Man City,Fulham,3,0,H
+05/11/23,Man United,Man City,0,1,A
+05/11/23,West Ham,Chelsea,1,0,H
+05/11/23,Newcastle,Aston Villa,0,0,D
+05/11/23,Burnley,Brentford,0,2,A
+06/11/23,Sheffield United,Arsenal,1,1,D
+06/11/23,Bournemouth,Liverpool,1,2,A
+11/11/23,Man City,Sheffield United,1,1,D
+11/11/23,Everton,Man United,0,1,A
+11/11/23,Tottenham,Brighton,3,1,H
+11/11/23,Aston Villa,Liverpool,1,2,A
+12/11/23,Sheffield United,Burnley,2,2,D
+12/11/23,Bournemouth,Nott'm Forest,2,1,H
+12/11/23,Everton,Nott'm Forest,0,0,D
+12/11/23,Bournemouth,Fulham,1,2,A
+13/11/23,Crystal Palace,Brentford,1,1,D
+13/11/23,Sheffield United,Aston Villa,0,0,D
+18/11/23,Man United,Liverpool,1,3,A
+18/11/23,Wolves,Arsenal,1,2,A
+18/11/23,Brighton,Nott'm Forest,2,1,H
+18/11/23,Everton,Newcastle,0,1,A
+19/11/23,Liverpool,Brentford,4,0,H
+19/11/23,Chelsea,Fulham,0,2,A
+19/11/23,West Ham,Crystal Palace,2,0,H
+19/11/23,Liverpool,Wolves,2,1,H
+20/11/23,Sheffield United,Bournemouth,0,1,A
+20/11/23,Tottenham,Newcastle,4,0,H
+25/11/23,Wolves,Fulham,0,3,A
+25/11/23,Newcastle,Nott'm Forest,0,2,A
+25/11/23,Wolves,Tottenham,1,2,A
+25/11/23,Chelsea,Crystal Palace,3,0,H
+26/11/23,Fulham,Sheffield United,3,0,H
+26/11/23,Brentford,Nott'm Forest,0,0,D
+26/11/23,Crystal Palace,Man United,0,1,A
+26/11/23,Arsenal,Man United,0,0,D
+27/11/23,Nott'm Forest,Man United,2,0,H
+27/11/23,Man City,Wolves,3,0,H
+02/12/23,Luton,Crystal Palace,2,1,H
+02/12/23,Arsenal,Luton,0,2,A
+02/12/23,Arsenal,Brighton,2,1,H
+02/12/23,West Ham,Luton,1,0,H
+03/12/23,Man City,Bournemouth,1,1,D
+03/12/23,Wolves,Sheffield United,1,1,D
+03/12/23,Liverpool,Man United,2,2,D
+03/12/23,Burnley,Chelsea,0,1,A
+04/12/23,West Ham,Man United,1,1,D
+04/12/23,Crystal Palace,Nott'm Forest,1,1,D
+09/12/23,Brentford,Fulham,3,0,H
+09/12/23,Luton,Burnley,1,1,D
+09/12/23,Burnley,Liverpool,0,0,D
+09/12/23,Aston Villa,Tottenham,1,3,A
+10/12/23,Fulham,Aston Villa,1,1,D
+10/12/23,Fulham,Luton,1,0,H
+10/12/23,Wolves,Everton,2,2,D
+10/12/23,Tottenham,Chelsea,1,1,D
+11/12/23,Brentford,Man United,0,3,A
+11/12/23,Man United,Arsenal,1,1,D
+16/12/23,Everton,Man City,0,2,A
+16/12/23,Sheffield United,Brighton,0,1,A
+16/12/23,Bournemouth,Newcastle,1,3,A
+16/12/23,Burnley,West Ham,2,1,H
+17/12/23,Burnley,Man City,0,2,A
+17/12/23,Brighton,Burnley,1,0,H
+17/12/23,Wolves,Luton,2,1,H
+17/12/23,Nott'm Forest,Burnley,1,0,H
+18/12/23,Nott'm Forest,Man City,0,1,A
+18/12/23,Tottenham,Man United,2,2,D
+23/12/23,Brighton,Everton,1,0,H
+23/12/23,Luton,Brentford,2,2,D
+23/12/23,Fulham,Man City,2,1,H
+23/12/23,Man City,Burnley,0,1,A
+24/12/23,Nott'm Forest,West Ham,0,2,A
+24/12/23,West Ham,Brentford,2,0,H
+24/12/23,West Ham,Brighton,2,2,D
+24/12/23,Bournemouth,Aston Villa,1,0,H
+25/12/23,Brentford,West Ham,0,1,A
+25/12/23,Arsenal,Sheffield United,1,1,D
+30/12/23,Fulham,Nott'm Forest,1,1,D
+30/12/23,Man United,Burnley,1,0,H
+30/12/23,Aston Villa,Chelsea,2,0,H
+30/12/23,Aston Villa,Brighton,0,0,D
+31/12/23,Liverpool,West Ham,2,0,H
+31/12/23,Newcastle,Sheffield United,1,2,A
+31/12/23,Arsenal,Brentford,1,0,H
+31/12/23,Chelsea,Everton,3,1,H
+01/01/24,West Ham,Sheffield United,2,1,H
+01/01/24,Newcastle,Burnley,2,0,H
+06/01/24,Crystal Palace,Burnley,0,0,D
+06/01/24,Tottenham,Luton,3,1,H
+06/01/24,Arsenal,Everton,2,0,H
+06/01/24,Sheffield United,Man United,1,2,A
+07/01/24,Crystal Palace,Liverpool,2,2,D
+07/01/24,Man City,Aston Villa,2,2,D
+07/01/24,Tottenham,Wolves,1,1,D
+07/01/24,Sheffield United,West Ham,0,0,D
+08/01/24,Newcastle,Man United,1,0,H
+08/01/24,Brentford,Tottenham,2,3,A
+13/01/24,Brighton,Crystal Palace,0,0,D
+13/01/24,Sheffield United,Wolves,1,3,A
+13/01/24,Everton,Arsenal,0,2,A
+13/01/24,Brighton,Aston Villa,1,2,A
+14/01/24,Brighton,West Ham,0,3,A
+14/01/24,Man City,Chelsea,1,0,H
+14/01/24,Tottenham,Everton,2,2,D
+14/01/24,Man City,Tottenham,2,2,D
+15/01/24,Nott'm Forest,Fulham,0,3,A
+15/01/24,Crystal Palace,Arsenal,0,1,A
+20/01/24,Man City,Man United,2,0,H
+20/01/24,Nott'm Forest,Wolves,4,0,H
+20/01/24,Aston Villa,Man United,1,1,D
+20/01/24,Fulham,Bournemouth,3,1,H
+21/01/24,Brighton,Man City,0,1,A
+21/01/24,West Ham,Tottenham,1,3,A
+21/01/24,West Ham,Newcastle,0,0,D
+21/01/24,Chelsea,Nott'm Forest,1,0,H
+22/01/24,Tottenham,West Ham,1,0,H
+22/01/24,Nott'm Forest,Bournemouth,1,1,D
+27/01/24,Man United,Wolves,0,1,A
+27/01/24,Arsenal,Aston Villa,1,1,D
+27/01/24,Bournemouth,Wolves,0,1,A
+27/01/24,Burnley,Aston Villa,1,2,A
+28/01/24,Luton,Brighton,2,1,H
+28/01/24,Chelsea,Luton,2,1,H
+28/01/24,Brentford,Man City,0,2,A
+28/01/24,Brentford,Luton,4,1,H
+29/01/24,Man City,West Ham,3,0,H
+29/01/24,Newcastle,Fulham,0,2,A
+03/02/24,Chelsea,Tottenham,0,3,A
+03/02/24,Newcastle,Brighton,4,1,H
+03/02/24,Brentford,Chelsea,2,1,H
+03/02/24,Nott'm Forest,Sheffield United,2,0,H
+04/02/24,Luton,Newcastle,0,2,A
+04/02/24,Chelsea,Aston Villa,0,1,A
+04/02/24,Arsenal,Fulham,1,1,D
+04/02/24,Fulham,Brentford,0,1,A
+05/02/24,Tottenham,Nott'm Forest,3,0,H
+05/02/24,Newcastle,Everton,2,1,H
+10/02/24,Newcastle,Liverpool,0,2,A
+10/02/24,Aston Villa,Wolves,3,0,H
+10/02/24,Sheffield United,Everton,1,1,D
+10/02/24,Sheffield United,Fulham,2,2,D
+11/02/24,Crystal Palace,Brighton,1,2,A
+11/02/24,Brighton,Luton,2,2,D
+11/02/24,Aston Villa,Fulham,2,1,H
+11/02/24,Brighton,Man United,1,2,A
+12/02/24,West Ham,Everton,1,0,H
+12/02/24,West Ham,Wolves,3,1,H
+17/02/24,Chelsea,Wolves,4,1,H
+17/02/24,Bournemouth,Luton,0,0,D
+17/02/24,Burnley,Arsenal,0,2,A
+17/02/24,Newcastle,Brentford,0,0,D
+18/02/24,Nott'm Forest,Newcastle,0,1,A
+18/02/24,Liverpool,Aston Villa,3,0,H
+18/02/24,Wolves,Man United,1,1,D
+18/02/24,Fulham,West Ham,2,1,H
+19/02/24,Luton,Tottenham,0,1,A
+19/02/24,Burnley,Nott'm Forest,1,2,A
+24/02/24,Chelsea,Burnley,1,1,D
+24/02/24,Tottenham,Fulham,2,0,H
+24/02/24,Newcastle,West Ham,1,2,A
+24/02/24,West Ham,Man City,1,0,H
+25/02/24,Brentford,Aston Villa,1,2,A
+25/02/24,Brentford,Everton,0,1,A
+25/02/24,Everton,Wolves,1,1,D
+25/02/24,Aston Villa,Brentford,2,1,H
+26/02/24,Liverpool,Crystal Palace,2,1,H
+26/02/24,Newcastle,Bournemouth,1,1,D
+02/03/24,Man City,Newcastle,4,1,H
+02/03/24,Luton,Everton,1,0,H
+02/03/24,Fulham,Chelsea,1,1,D
+02/03/24,Aston Villa,Newcastle,1,3,A
+03/03/24,Man City,Brentford,1,0,H
+03/03/24,Sheffield United,Nott'm Forest,0,1,A
+03/03/24,Brentford,Arsenal,1,2,A
+03/03/24,Liverpool,Everton,0,0,D
+04/03/24,Bournemouth,Man United,1,0,H
+04/03/24,Tottenham,Man City,0,2,A
+09/03/24,Burnley,Tottenham,0,3,A
+09/03/24,Luton,Wolves,0,3,A
+09/03/24,Wolves,Liverpool,1,4,A
+09/03/24,Crystal Palace,Tottenham,0,0,D
+10/03/24,Aston Villa,Sheffield United,2,2,D
+10/03/24,Liverpool,Chelsea,1,0,H
+10/03/24,Everton,West Ham,2,0,H
+10/03/24,Man United,Nott'm Forest,2,0,H
+11/03/24,Man United,Luton,3,3,D
+11/03/24,Crystal Palace,Man City,1,0,H
+16/03/24,Man United,Bournemouth,1,1,D
+16/03/24,Tottenham,Crystal Palace,2,1,H
+16/03/24,Sheffield United,Chelsea,0,2,A
+16/03/24,Burnley,Bournemouth,3,3,D
+17/03/24,Brighton,Wolves,3,0,H
+17/03/24,Luton,Aston Villa,0,1,A
+17/03/24,Burnley,Everton,2,3,A
+17/03/24,Liverpool,Bournemouth,3,0,H
+18/03/24,Fulham,Brighton,0,1,A
+18/03/24,Aston Villa,Everton,2,1,H
+23/03/24,Aston Villa,Burnley,2,0,H
+23/03/24,Everton,Chelsea,3,0,H
+23/03/24,Brentford,Newcastle,2,4,A
+23/03/24,Man United,Brentford,1,2,A
+24/03/24,Bournemouth,Tottenham,1,2,A
+24/03/24,Bournemouth,Sheffield United,3,0,H
+24/03/24,Liverpool,Sheffield United,2,1,H
+24/03/24,Wolves,Burnley,0,1,A
+25/03/24,Brighton,Chelsea,4,1,H
+25/03/24,Newcastle,Chelsea,0,2,A
+30/03/24,Chelsea,Liverpool,1,1,D
+30/03/24,Wolves,Man City,1,2,A
+30/03/24,Tottenham,Liverpool,1,3,A
+30/03/24,Aston Villa,Crystal Palace,1,0,H
+31/03/24,Liverpool,Brighton,3,2,H
+31/03/24,Bournemouth,Everton,2,1,H
+31/03/24,Man United,Everton,2,1,H
+31/03/24,Man United,West Ham,1,0,H
+01/04/24,Brighton,Tottenham,0,0,D
+01/04/24,Newcastle,Crystal Palace,2,1,H
+06/04/24,Luton,Chelsea,0,1,A
+06/04/24,Luton,Nott'm Forest,2,1,H
+06/04/24,Man United,Aston Villa,2,1,H
+06/04/24,Everton,Bournemouth,1,1,D
+07/04/24,Crystal Palace,Chelsea,0,1,A
+07/04/24,Sheffield United,Man City,0,2,A
+07/04/24,Man United,Chelsea,1,2,A
+07/04/24,Luton,Fulham,2,0,H
+08/04/24,Crystal Palace,Fulham,4,0,H
+08/04/24,Arsenal,Crystal Palace,3,3,D
+13/04/24,Liverpool,Newcastle,1,2,A
+13/04/24,Brentford,Burnley,1,1,D
+13/04/24,Tottenham,Aston Villa,0,0,D
+13/04/24,Everton,Sheffield United,0,0,D
+14/04/24,Nott'm Forest,Everton,2,1,H
+14/04/24,Luton,Man United,1,1,D
+14/04/24,Burnley,Man United,0,1,A
+14/04/24,Everton,Liverpool,0,1,A
+15/04/24,Brentford,Brighton,2,2,D
+15/04/24,Arsenal,Wolves,1,0,H
+20/04/24,Bournemouth,Crystal Palace,1,0,H
+20/04/24,West Ham,Nott'm Forest,2,0,H
+20/04/24,Fulham,Everton,0,0,D
+20/04/24,Everton,Burnley,2,3,A
+21/04/24,Brighton,Newcastle,3,3,D
+21/04/24,Arsenal,Bournemouth,1,1,D
+21/04/24,Arsenal,Burnley,3,0,H
+21/04/24,Nott'm Forest,Liverpool,2,3,A
+22/04/24,Brentford,Sheffield United,1,0,H
+22/04/24,Brighton,Liverpool,0,3,A
+27/04/24,Wolves,West Ham,2,1,H
+27/04/24,Sheffield United,Crystal Palace,1,3,A
+27/04/24,Brighton,Brentford,3,3,D
+27/04/24,Chelsea,Brentford,0,1,A
+28/04/24,Fulham,Arsenal,0,1,A
+28/04/24,Fulham,Tottenham,1,1,D
+28/04/24,Liverpool,Man City,0,2,A
+28/04/24,Arsenal,West Ham,2,2,D
+29/04/24,Chelsea,Arsenal,0,1,A
+29/04/24,Burnley,Crystal Palace,0,2,A

@@ -1,0 +1,31 @@
+{
+  "version": "20260513-213257",
+  "trained_at": "2026-05-13T21:32:57.359303+00:00",
+  "n_matches": 2259,
+  "date_range": [
+    "2021-08-13",
+    "2026-05-11"
+  ],
+  "holdout_accuracy": 0.4349112426035503,
+  "holdout_log_loss": 1.2051547457326472,
+  "feature_names": [
+    "home_elo",
+    "away_elo",
+    "elo_diff",
+    "home_form",
+    "away_form",
+    "form_diff",
+    "home_gd_form",
+    "away_gd_form",
+    "home_h2h",
+    "away_h2h",
+    "home_rest_days",
+    "away_rest_days"
+  ],
+  "models": [
+    "CatBoost",
+    "LightGBM",
+    "XGBoost"
+  ],
+  "teams_count": 27
+}

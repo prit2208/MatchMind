@@ -1,0 +1,38 @@
+# MatchMind - production-ready compose file.
+# Usage:
+#   docker-compose up --build
+# Then open http://localhost in the browser.
+
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: matchmind-backend
+    environment:
+      - CORS_ORIGINS=http://localhost,http://localhost:80,http://frontend
+    # Mount the data + models directories so re-training persists across rebuilds.
+    volumes:
+      - ./backend/app/data:/app/app/data
+      - ./backend/models:/app/models
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health').read()"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+    # Expose 8000 inside the docker network. Uncomment ports to also
+    # reach the API directly from the host for debugging:
+    # ports:
+    #   - "8000:8000"
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: matchmind-frontend
+    depends_on:
+      - backend
+    ports:
+      - "80:80"
+    restart: unless-stopped

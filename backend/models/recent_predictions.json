@@ -1,0 +1,4734 @@
+[
+  {
+    "date": "2026-05-11",
+    "home_team": "Tottenham",
+    "away_team": "Leeds",
+    "predicted": "D",
+    "actual": "D",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.2695340291065056,
+      "draw": 0.655488237757034,
+      "away_win": 0.07497772816940665
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-05-10",
+    "home_team": "Crystal Palace",
+    "away_team": "Everton",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5088940931569172,
+      "draw": 0.2956965515420528,
+      "away_win": 0.19540936026808373
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2026-05-10",
+    "home_team": "Burnley",
+    "away_team": "Aston Villa",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.37876350475006554,
+      "draw": 0.11494790153837264,
+      "away_win": 0.5062885937115617
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2026-05-10",
+    "home_team": "West Ham",
+    "away_team": "Arsenal",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.007909300551215512,
+      "draw": 0.03874722060429746,
+      "away_win": 0.9533434673581752
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-05-10",
+    "home_team": "Nott'm Forest",
+    "away_team": "Newcastle",
+    "predicted": "D",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.1500499681094427,
+      "draw": 0.6245079104986182,
+      "away_win": 0.2254421213919391
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-05-09",
+    "home_team": "Brighton",
+    "away_team": "Wolves",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.494492846118148,
+      "draw": 0.37767950225002583,
+      "away_win": 0.12782767025827776
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2026-05-09",
+    "home_team": "Liverpool",
+    "away_team": "Chelsea",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.7268228162880236,
+      "draw": 0.1504763614142232,
+      "away_win": 0.12270081236364584
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-05-09",
+    "home_team": "Fulham",
+    "away_team": "Bournemouth",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6167100795742327,
+      "draw": 0.15940982288180552,
+      "away_win": 0.22388009257690808
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-05-09",
+    "home_team": "Sunderland",
+    "away_team": "Man United",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5588034851205224,
+      "draw": 0.04051860080266017,
+      "away_win": 0.40067789979653795
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-05-09",
+    "home_team": "Man City",
+    "away_team": "Brentford",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.8651296742064675,
+      "draw": 0.10719140900646308,
+      "away_win": 0.02767890685296198
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2026-05-04",
+    "home_team": "Everton",
+    "away_team": "Man City",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5378124343927088,
+      "draw": 0.09317898421267194,
+      "away_win": 0.3690085664934581
+    },
+    "score": "3-3"
+  },
+  {
+    "date": "2026-05-04",
+    "home_team": "Chelsea",
+    "away_team": "Nott'm Forest",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.339587904732448,
+      "draw": 0.2663891273704623,
+      "away_win": 0.3940229678970897
+    },
+    "score": "1-3"
+  },
+  {
+    "date": "2026-05-03",
+    "home_team": "Aston Villa",
+    "away_team": "Tottenham",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8836441735312871,
+      "draw": 0.07601546690068416,
+      "away_win": 0.04034037322742643
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2026-05-03",
+    "home_team": "Bournemouth",
+    "away_team": "Crystal Palace",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6280752134146699,
+      "draw": 0.18869198804042142,
+      "away_win": 0.18323278364374748
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2026-05-03",
+    "home_team": "Man United",
+    "away_team": "Liverpool",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6245029495085591,
+      "draw": 0.08714495065826887,
+      "away_win": 0.28835209486611824
+    },
+    "score": "3-2"
+  },
+  {
+    "date": "2026-05-02",
+    "home_team": "Arsenal",
+    "away_team": "Fulham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.38600992709562193,
+      "draw": 0.33527090133595894,
+      "away_win": 0.2787191715684192
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2026-05-02",
+    "home_team": "Wolves",
+    "away_team": "Sunderland",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6357222148836214,
+      "draw": 0.10513774589362666,
+      "away_win": 0.2591400317721714
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-05-02",
+    "home_team": "Brentford",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5701138304803776,
+      "draw": 0.29962215129612696,
+      "away_win": 0.13026401325644174
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2026-05-02",
+    "home_team": "Newcastle",
+    "away_team": "Brighton",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.02810607210682321,
+      "draw": 0.02374885977571842,
+      "away_win": 0.9481450910124716
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2026-05-01",
+    "home_team": "Leeds",
+    "away_team": "Burnley",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.9332527366195295,
+      "draw": 0.04154186181246113,
+      "away_win": 0.02520539582485343
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2026-04-27",
+    "home_team": "Man United",
+    "away_team": "Brentford",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.7737657763936444,
+      "draw": 0.13300981604905873,
+      "away_win": 0.09322440010671625
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-04-25",
+    "home_team": "Fulham",
+    "away_team": "Aston Villa",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.516737055242872,
+      "draw": 0.09779840062096723,
+      "away_win": 0.38546452923499963
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2026-04-25",
+    "home_team": "Liverpool",
+    "away_team": "Crystal Palace",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.3972724851056168,
+      "draw": 0.2642189685789379,
+      "away_win": 0.33850854134839164
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2026-04-25",
+    "home_team": "West Ham",
+    "away_team": "Everton",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.17845264763346744,
+      "draw": 0.13965235199233592,
+      "away_win": 0.681895010308304
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-04-25",
+    "home_team": "Arsenal",
+    "away_team": "Newcastle",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.4395225986158413,
+      "draw": 0.3281500068253431,
+      "away_win": 0.23232740945997676
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2026-04-25",
+    "home_team": "Wolves",
+    "away_team": "Tottenham",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.28528979968385665,
+      "draw": 0.1965616869264347,
+      "away_win": 0.5181485133897087
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-04-24",
+    "home_team": "Sunderland",
+    "away_team": "Nott'm Forest",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6641369735517206,
+      "draw": 0.13622641089668244,
+      "away_win": 0.1996366205186507
+    },
+    "score": "0-5"
+  },
+  {
+    "date": "2026-04-22",
+    "home_team": "Bournemouth",
+    "away_team": "Leeds",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.06437371571239127,
+      "draw": 0.10481441034600315,
+      "away_win": 0.8308118615239711
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2026-04-22",
+    "home_team": "Burnley",
+    "away_team": "Man City",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8118460231271586,
+      "draw": 0.09911052829713136,
+      "away_win": 0.08904345354276372
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-04-21",
+    "home_team": "Brighton",
+    "away_team": "Chelsea",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5489148317924963,
+      "draw": 0.3328728975111269,
+      "away_win": 0.11821227814695734
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2026-04-20",
+    "home_team": "Crystal Palace",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.7754499470919597,
+      "draw": 0.1276177410074837,
+      "away_win": 0.09693232555995439
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-04-19",
+    "home_team": "Man City",
+    "away_team": "Arsenal",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6792431167234524,
+      "draw": 0.2626525242936062,
+      "away_win": 0.05810435153236076
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-04-19",
+    "home_team": "Nott'm Forest",
+    "away_team": "Burnley",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.47776853358667415,
+      "draw": 0.2039220832688404,
+      "away_win": 0.3183093632762705
+    },
+    "score": "4-1"
+  },
+  {
+    "date": "2026-04-19",
+    "home_team": "Aston Villa",
+    "away_team": "Sunderland",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6295265797777203,
+      "draw": 0.24258457614132556,
+      "away_win": 0.1278888266962661
+    },
+    "score": "4-3"
+  },
+  {
+    "date": "2026-04-19",
+    "home_team": "Everton",
+    "away_team": "Liverpool",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6465941984584368,
+      "draw": 0.15897922713394957,
+      "away_win": 0.19442656447350617
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2026-04-18",
+    "home_team": "Chelsea",
+    "away_team": "Man United",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6158420114207973,
+      "draw": 0.26110040868493195,
+      "away_win": 0.12305758982837818
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-04-18",
+    "home_team": "Tottenham",
+    "away_team": "Brighton",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.4307865855391693,
+      "draw": 0.09412099089926569,
+      "away_win": 0.47509242107803806
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2026-04-18",
+    "home_team": "Newcastle",
+    "away_team": "Bournemouth",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.675813837592504,
+      "draw": 0.1338714769596736,
+      "away_win": 0.19031467799724186
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2026-04-18",
+    "home_team": "Leeds",
+    "away_team": "Wolves",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.7806001357024056,
+      "draw": 0.09442153557593465,
+      "away_win": 0.1249783287216597
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2026-04-18",
+    "home_team": "Brentford",
+    "away_team": "Fulham",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.1461124984495516,
+      "draw": 0.13816047428222822,
+      "away_win": 0.7157270322352739
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-04-13",
+    "home_team": "Man United",
+    "away_team": "Leeds",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5668751391076285,
+      "draw": 0.17428914571350207,
+      "away_win": 0.2588357201459231
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2026-04-12",
+    "home_team": "Chelsea",
+    "away_team": "Man City",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.1785010057455104,
+      "draw": 0.05176474989146678,
+      "away_win": 0.7697342530553669
+    },
+    "score": "0-3"
+  },
+  {
+    "date": "2026-04-12",
+    "home_team": "Sunderland",
+    "away_team": "Tottenham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6577370792939691,
+      "draw": 0.28881027850582053,
+      "away_win": 0.05345263443918893
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2026-04-12",
+    "home_team": "Nott'm Forest",
+    "away_team": "Aston Villa",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.09277268334529043,
+      "draw": 0.17700036051872944,
+      "away_win": 0.7302269486853996
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-04-12",
+    "home_team": "Crystal Palace",
+    "away_team": "Newcastle",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.19658038023083532,
+      "draw": 0.2708363068928079,
+      "away_win": 0.5325833128763567
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-04-11",
+    "home_team": "Liverpool",
+    "away_team": "Fulham",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6506044226292786,
+      "draw": 0.2138402176801056,
+      "away_win": 0.13555535472356203
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2026-04-11",
+    "home_team": "Burnley",
+    "away_team": "Brighton",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3235828284291901,
+      "draw": 0.2702569303227255,
+      "away_win": 0.4061602412480844
+    },
+    "score": "0-2"
+  },
+  {
+    "date": "2026-04-11",
+    "home_team": "Brentford",
+    "away_team": "Everton",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.06831308161533907,
+      "draw": 0.2784485010308329,
+      "away_win": 0.6532384103689087
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2026-04-11",
+    "home_team": "Arsenal",
+    "away_team": "Bournemouth",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.7907269116904533,
+      "draw": 0.139437681655011,
+      "away_win": 0.06983540292924544
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2026-04-10",
+    "home_team": "West Ham",
+    "away_team": "Wolves",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6442640370992675,
+      "draw": 0.15976445469096615,
+      "away_win": 0.19597150075918587
+    },
+    "score": "4-0"
+  },
+  {
+    "date": "2026-03-22",
+    "home_team": "Aston Villa",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.919474087216383,
+      "draw": 0.03803250837326579,
+      "away_win": 0.04249342334724351
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2026-03-22",
+    "home_team": "Newcastle",
+    "away_team": "Sunderland",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6549546983036284,
+      "draw": 0.1009130208056777,
+      "away_win": 0.24413226102247906
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2026-03-22",
+    "home_team": "Tottenham",
+    "away_team": "Nott'm Forest",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3801827823516076,
+      "draw": 0.2839907236492584,
+      "away_win": 0.3358264890320803
+    },
+    "score": "0-3"
+  },
+  {
+    "date": "2026-03-21",
+    "home_team": "Everton",
+    "away_team": "Chelsea",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.11715469639909341,
+      "draw": 0.1580010613859168,
+      "away_win": 0.7248442397314628
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2026-03-21",
+    "home_team": "Brighton",
+    "away_team": "Liverpool",
+    "predicted": "D",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.14476311157824204,
+      "draw": 0.7752621502924399,
+      "away_win": 0.07997471950286648
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-03-21",
+    "home_team": "Fulham",
+    "away_team": "Burnley",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.23605182314937187,
+      "draw": 0.06993008349168991,
+      "away_win": 0.6940181057765726
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2026-03-21",
+    "home_team": "Leeds",
+    "away_team": "Brentford",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5728137677564246,
+      "draw": 0.06789658750870954,
+      "away_win": 0.3592896385260487
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-03-20",
+    "home_team": "Bournemouth",
+    "away_team": "Man United",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.31162888791860865,
+      "draw": 0.08351567155782035,
+      "away_win": 0.6048554355565173
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2026-03-16",
+    "home_team": "Brentford",
+    "away_team": "Wolves",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3948895685329174,
+      "draw": 0.20283673138771766,
+      "away_win": 0.4022736901452575
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2026-03-15",
+    "home_team": "Crystal Palace",
+    "away_team": "Leeds",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.7332036955221387,
+      "draw": 0.17110281282633258,
+      "away_win": 0.09569349661858233
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-03-15",
+    "home_team": "Man United",
+    "away_team": "Aston Villa",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.18329985294456486,
+      "draw": 0.047486113098420844,
+      "away_win": 0.7692140376823047
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2026-03-15",
+    "home_team": "Nott'm Forest",
+    "away_team": "Fulham",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.512180543913131,
+      "draw": 0.36907637055995873,
+      "away_win": 0.11874308304338332
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-03-15",
+    "home_team": "Liverpool",
+    "away_team": "Tottenham",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.7404871384193866,
+      "draw": 0.1705800441026872,
+      "away_win": 0.08893281623616266
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-03-14",
+    "home_team": "Burnley",
+    "away_team": "Bournemouth",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.039739405050340126,
+      "draw": 0.15046492314708193,
+      "away_win": 0.8097956668355241
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-03-14",
+    "home_team": "Sunderland",
+    "away_team": "Brighton",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.4104653508353642,
+      "draw": 0.16754263540886863,
+      "away_win": 0.4219920038216598
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-03-14",
+    "home_team": "Chelsea",
+    "away_team": "Newcastle",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.47077079639216307,
+      "draw": 0.4552701411385633,
+      "away_win": 0.07395907240338105
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-03-14",
+    "home_team": "West Ham",
+    "away_team": "Man City",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.10924774063260718,
+      "draw": 0.11665984890480756,
+      "away_win": 0.7740924005284778
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-03-14",
+    "home_team": "Arsenal",
+    "away_team": "Everton",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6951949814355296,
+      "draw": 0.28507433526731357,
+      "away_win": 0.019730689505973956
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2026-03-05",
+    "home_team": "Tottenham",
+    "away_team": "Crystal Palace",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.23289941104657685,
+      "draw": 0.06153667673762216,
+      "away_win": 0.7055639084905106
+    },
+    "score": "1-3"
+  },
+  {
+    "date": "2026-03-04",
+    "home_team": "Newcastle",
+    "away_team": "Man United",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5213840453834234,
+      "draw": 0.38205171107224817,
+      "away_win": 0.09656425099490895
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-03-04",
+    "home_team": "Man City",
+    "away_team": "Nott'm Forest",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8196409065986852,
+      "draw": 0.11321140068765184,
+      "away_win": 0.06714770885658757
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2026-03-04",
+    "home_team": "Brighton",
+    "away_team": "Arsenal",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.9032818092171118,
+      "draw": 0.08039324924271278,
+      "away_win": 0.016324928812100216
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-03-04",
+    "home_team": "Aston Villa",
+    "away_team": "Chelsea",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.09623812429822598,
+      "draw": 0.27488172162870733,
+      "away_win": 0.6288801590401204
+    },
+    "score": "1-4"
+  },
+  {
+    "date": "2026-03-04",
+    "home_team": "Fulham",
+    "away_team": "West Ham",
+    "predicted": "D",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.14486868732485894,
+      "draw": 0.6854867567892803,
+      "away_win": 0.16964454595175335
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-03-03",
+    "home_team": "Wolves",
+    "away_team": "Liverpool",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.264027842964308,
+      "draw": 0.1297118482163245,
+      "away_win": 0.6062602939182062
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-03-03",
+    "home_team": "Leeds",
+    "away_team": "Sunderland",
+    "predicted": "D",
+    "actual": "D",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.40299540247732396,
+      "draw": 0.5386405295229073,
+      "away_win": 0.058364050615080675
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-03-03",
+    "home_team": "Bournemouth",
+    "away_team": "Brentford",
+    "predicted": "D",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.06601498061135093,
+      "draw": 0.6575755048216793,
+      "away_win": 0.2764095294681311
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-03-03",
+    "home_team": "Everton",
+    "away_team": "Burnley",
+    "predicted": "D",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3983890065651369,
+      "draw": 0.43601038374079354,
+      "away_win": 0.16560060472701585
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2026-03-01",
+    "home_team": "Arsenal",
+    "away_team": "Chelsea",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.7833124088470584,
+      "draw": 0.19994388472378508,
+      "away_win": 0.016743691217554427
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-03-01",
+    "home_team": "Man United",
+    "away_team": "Crystal Palace",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5088951442587327,
+      "draw": 0.2543537257700476,
+      "away_win": 0.23675112997121958
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-03-01",
+    "home_team": "Brighton",
+    "away_team": "Nott'm Forest",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5524315472259739,
+      "draw": 0.07815891457597697,
+      "away_win": 0.36940952950570516
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-03-01",
+    "home_team": "Fulham",
+    "away_team": "Tottenham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.525824473494971,
+      "draw": 0.20651278672166995,
+      "away_win": 0.2676627248821979
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-02-28",
+    "home_team": "Bournemouth",
+    "away_team": "Sunderland",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.8743886130813167,
+      "draw": 0.0761608803692838,
+      "away_win": 0.04945049971970054
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-02-28",
+    "home_team": "Burnley",
+    "away_team": "Brentford",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.28105246498655206,
+      "draw": 0.23085528124163793,
+      "away_win": 0.4880922587388637
+    },
+    "score": "3-4"
+  },
+  {
+    "date": "2026-02-28",
+    "home_team": "Newcastle",
+    "away_team": "Everton",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.03904202188533886,
+      "draw": 0.430444743808994,
+      "away_win": 0.5305132437741132
+    },
+    "score": "2-3"
+  },
+  {
+    "date": "2026-02-28",
+    "home_team": "Leeds",
+    "away_team": "Man City",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8501303337326673,
+      "draw": 0.0490499726056906,
+      "away_win": 0.10081970980456667
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-02-28",
+    "home_team": "Liverpool",
+    "away_team": "West Ham",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.05408564882713831,
+      "draw": 0.042000142835570464,
+      "away_win": 0.9039141878481947
+    },
+    "score": "5-2"
+  },
+  {
+    "date": "2026-02-27",
+    "home_team": "Wolves",
+    "away_team": "Aston Villa",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.03241080284579369,
+      "draw": 0.03206149234199005,
+      "away_win": 0.9355277181611732
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2026-02-23",
+    "home_team": "Everton",
+    "away_team": "Man United",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5912881411870575,
+      "draw": 0.02840938989890364,
+      "away_win": 0.3803024602216949
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-02-22",
+    "home_team": "Crystal Palace",
+    "away_team": "Wolves",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.648849479783557,
+      "draw": 0.08928963947713205,
+      "away_win": 0.2618608819810744
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2026-02-22",
+    "home_team": "Nott'm Forest",
+    "away_team": "Liverpool",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.07641369286090428,
+      "draw": 0.09677277726584675,
+      "away_win": 0.8268135311150124
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-02-22",
+    "home_team": "Tottenham",
+    "away_team": "Arsenal",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.4586172887834084,
+      "draw": 0.0811669141969658,
+      "away_win": 0.4602157870855183
+    },
+    "score": "1-4"
+  },
+  {
+    "date": "2026-02-22",
+    "home_team": "Sunderland",
+    "away_team": "Fulham",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.11525912791497557,
+      "draw": 0.4209477750214448,
+      "away_win": 0.46379310451416017
+    },
+    "score": "1-3"
+  },
+  {
+    "date": "2026-02-21",
+    "home_team": "Man City",
+    "away_team": "Newcastle",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.8748744143071622,
+      "draw": 0.07020554776760915,
+      "away_win": 0.05492002861200287
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-02-21",
+    "home_team": "West Ham",
+    "away_team": "Bournemouth",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.508128771259006,
+      "draw": 0.185366700301964,
+      "away_win": 0.3065045284390299
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-02-21",
+    "home_team": "Brentford",
+    "away_team": "Brighton",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8104494582933842,
+      "draw": 0.11973192176290103,
+      "away_win": 0.0698186155975427
+    },
+    "score": "0-2"
+  },
+  {
+    "date": "2026-02-21",
+    "home_team": "Aston Villa",
+    "away_team": "Leeds",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8460148388371431,
+      "draw": 0.11079875518056319,
+      "away_win": 0.043186407224057144
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-02-21",
+    "home_team": "Chelsea",
+    "away_team": "Burnley",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.9118879322828984,
+      "draw": 0.05506797440177186,
+      "away_win": 0.03304408462298566
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-02-18",
+    "home_team": "Wolves",
+    "away_team": "Arsenal",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.022322358380069112,
+      "draw": 0.04848631932850223,
+      "away_win": 0.9291913021127729
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2026-02-12",
+    "home_team": "Brentford",
+    "away_team": "Arsenal",
+    "predicted": "D",
+    "actual": "D",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.29489035096127414,
+      "draw": 0.5808228269396967,
+      "away_win": 0.12428680223081429
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-02-11",
+    "home_team": "Aston Villa",
+    "away_team": "Brighton",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5668676377241649,
+      "draw": 0.3492900689407496,
+      "away_win": 0.08384229333508546
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2026-02-11",
+    "home_team": "Man City",
+    "away_team": "Fulham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6655670833945669,
+      "draw": 0.29471420733285564,
+      "away_win": 0.039718711756104454
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2026-02-11",
+    "home_team": "Nott'm Forest",
+    "away_team": "Wolves",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6272984132811262,
+      "draw": 0.3107944287078889,
+      "away_win": 0.061907154906576334
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-02-11",
+    "home_team": "Crystal Palace",
+    "away_team": "Burnley",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6366348585501199,
+      "draw": 0.3300147136510602,
+      "away_win": 0.033350429506244506
+    },
+    "score": "2-3"
+  },
+  {
+    "date": "2026-02-11",
+    "home_team": "Sunderland",
+    "away_team": "Liverpool",
+    "predicted": "D",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3390204136016637,
+      "draw": 0.40805351335287354,
+      "away_win": 0.2529260730454628
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-02-10",
+    "home_team": "Chelsea",
+    "away_team": "Leeds",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6217056445499513,
+      "draw": 0.18390765544667165,
+      "away_win": 0.19438669006926976
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2026-02-10",
+    "home_team": "Everton",
+    "away_team": "Bournemouth",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.45779527733319686,
+      "draw": 0.3507406755879818,
+      "away_win": 0.1914640421117676
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2026-02-10",
+    "home_team": "Tottenham",
+    "away_team": "Newcastle",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8893964517567509,
+      "draw": 0.0912392565197323,
+      "away_win": 0.01936428644602223
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2026-02-10",
+    "home_team": "West Ham",
+    "away_team": "Man United",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.24111344456567488,
+      "draw": 0.10824135056952074,
+      "away_win": 0.650645212315385
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-02-08",
+    "home_team": "Brighton",
+    "away_team": "Crystal Palace",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3794186967440066,
+      "draw": 0.2554213959510508,
+      "away_win": 0.36515990233788886
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-02-08",
+    "home_team": "Liverpool",
+    "away_team": "Man City",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.36959307162387806,
+      "draw": 0.16697674899803538,
+      "away_win": 0.4634301843451403
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2026-02-07",
+    "home_team": "Arsenal",
+    "away_team": "Sunderland",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.4795124301736899,
+      "draw": 0.2374236829980161,
+      "away_win": 0.28306389676240146
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2026-02-07",
+    "home_team": "Bournemouth",
+    "away_team": "Aston Villa",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.24468683444198627,
+      "draw": 0.06287747044589967,
+      "away_win": 0.6924356975956409
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-02-07",
+    "home_team": "Man United",
+    "away_team": "Tottenham",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.017594253989199896,
+      "draw": 0.151340282468256,
+      "away_win": 0.8310654501935871
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2026-02-07",
+    "home_team": "Fulham",
+    "away_team": "Everton",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.810988150249492,
+      "draw": 0.10184070519827655,
+      "away_win": 0.08717112716754333
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2026-02-07",
+    "home_team": "Newcastle",
+    "away_team": "Brentford",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.7839437529999929,
+      "draw": 0.19405506200936107,
+      "away_win": 0.022001171952130055
+    },
+    "score": "2-3"
+  },
+  {
+    "date": "2026-02-07",
+    "home_team": "Wolves",
+    "away_team": "Chelsea",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.27851837926020095,
+      "draw": 0.22231624254398233,
+      "away_win": 0.49916536826170926
+    },
+    "score": "1-3"
+  },
+  {
+    "date": "2026-02-07",
+    "home_team": "Burnley",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5934848343428389,
+      "draw": 0.24654049309730244,
+      "away_win": 0.15997468001043916
+    },
+    "score": "0-2"
+  },
+  {
+    "date": "2026-02-06",
+    "home_team": "Leeds",
+    "away_team": "Nott'm Forest",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3023744276266507,
+      "draw": 0.1303320486360777,
+      "away_win": 0.5672935088361104
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2026-02-02",
+    "home_team": "Sunderland",
+    "away_team": "Burnley",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.46172251490811966,
+      "draw": 0.22646736443706642,
+      "away_win": 0.3118101107207065
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2026-02-01",
+    "home_team": "Tottenham",
+    "away_team": "Man City",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.04432926200686824,
+      "draw": 0.13447055325038526,
+      "away_win": 0.821200172635553
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2026-02-01",
+    "home_team": "Aston Villa",
+    "away_team": "Brentford",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5933802285461429,
+      "draw": 0.17788459902300816,
+      "away_win": 0.22873517739790264
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-02-01",
+    "home_team": "Man United",
+    "away_team": "Fulham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.41550034624217075,
+      "draw": 0.396620107813246,
+      "away_win": 0.18787955587869073
+    },
+    "score": "3-2"
+  },
+  {
+    "date": "2026-02-01",
+    "home_team": "Nott'm Forest",
+    "away_team": "Crystal Palace",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.4010785524146409,
+      "draw": 0.20424422191305913,
+      "away_win": 0.3946772356064076
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-01-31",
+    "home_team": "Liverpool",
+    "away_team": "Newcastle",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.24541022426129763,
+      "draw": 0.050696122213188255,
+      "away_win": 0.7038936485584605
+    },
+    "score": "4-1"
+  },
+  {
+    "date": "2026-01-31",
+    "home_team": "Wolves",
+    "away_team": "Bournemouth",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.8611658785377609,
+      "draw": 0.10375098997623593,
+      "away_win": 0.03508313148600315
+    },
+    "score": "0-2"
+  },
+  {
+    "date": "2026-01-31",
+    "home_team": "Chelsea",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5767534109225999,
+      "draw": 0.13670260779808163,
+      "away_win": 0.2865439862463722
+    },
+    "score": "3-2"
+  },
+  {
+    "date": "2026-01-31",
+    "home_team": "Brighton",
+    "away_team": "Everton",
+    "predicted": "D",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.26950086065733875,
+      "draw": 0.4900532886319824,
+      "away_win": 0.24044584077657136
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-01-31",
+    "home_team": "Leeds",
+    "away_team": "Arsenal",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.07353045488118289,
+      "draw": 0.14619450372862183,
+      "away_win": 0.7802750401484319
+    },
+    "score": "0-4"
+  },
+  {
+    "date": "2026-01-26",
+    "home_team": "Everton",
+    "away_team": "Leeds",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5913350173423697,
+      "draw": 0.301312498708037,
+      "away_win": 0.10735246904843204
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-01-25",
+    "home_team": "Arsenal",
+    "away_team": "Man United",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6456745027532461,
+      "draw": 0.3330886924139421,
+      "away_win": 0.02123682252794068
+    },
+    "score": "2-3"
+  },
+  {
+    "date": "2026-01-25",
+    "home_team": "Crystal Palace",
+    "away_team": "Chelsea",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.37752162179600335,
+      "draw": 0.2028304186084564,
+      "away_win": 0.4196479695296476
+    },
+    "score": "1-3"
+  },
+  {
+    "date": "2026-01-25",
+    "home_team": "Brentford",
+    "away_team": "Nott'm Forest",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.1707465811982676,
+      "draw": 0.2127035713390566,
+      "away_win": 0.6165498375285683
+    },
+    "score": "0-2"
+  },
+  {
+    "date": "2026-01-25",
+    "home_team": "Newcastle",
+    "away_team": "Aston Villa",
+    "predicted": "D",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.17419929900190168,
+      "draw": 0.45428596270403504,
+      "away_win": 0.3715147333270095
+    },
+    "score": "0-2"
+  },
+  {
+    "date": "2026-01-24",
+    "home_team": "Bournemouth",
+    "away_team": "Liverpool",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.08222889215008534,
+      "draw": 0.1381002136734237,
+      "away_win": 0.7796708767918029
+    },
+    "score": "3-2"
+  },
+  {
+    "date": "2026-01-24",
+    "home_team": "Fulham",
+    "away_team": "Brighton",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.34552463913976594,
+      "draw": 0.10504971003931723,
+      "away_win": 0.5494256682056049
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-01-24",
+    "home_team": "Man City",
+    "away_team": "Wolves",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.7771557163427815,
+      "draw": 0.10300596794722093,
+      "away_win": 0.1198383057758902
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2026-01-24",
+    "home_team": "Burnley",
+    "away_team": "Tottenham",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.04567331434807507,
+      "draw": 0.03608111727426747,
+      "away_win": 0.918245571482066
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2026-01-24",
+    "home_team": "West Ham",
+    "away_team": "Sunderland",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.08321181177708102,
+      "draw": 0.04414284910279901,
+      "away_win": 0.8726453416036467
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2026-01-19",
+    "home_team": "Brighton",
+    "away_team": "Bournemouth",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8196016331809693,
+      "draw": 0.11608653861875785,
+      "away_win": 0.06431180895293968
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-01-18",
+    "home_team": "Wolves",
+    "away_team": "Newcastle",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.04290792943876631,
+      "draw": 0.3579191269895959,
+      "away_win": 0.5991729485386914
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-01-18",
+    "home_team": "Aston Villa",
+    "away_team": "Everton",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.7349310077808177,
+      "draw": 0.13054406501348884,
+      "away_win": 0.1345249222386398
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2026-01-17",
+    "home_team": "Man United",
+    "away_team": "Man City",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.30856202629430746,
+      "draw": 0.06514647820781906,
+      "away_win": 0.6262915041902175
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2026-01-17",
+    "home_team": "Liverpool",
+    "away_team": "Burnley",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6694947849368846,
+      "draw": 0.09583623117393214,
+      "away_win": 0.2346689814056564
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-01-17",
+    "home_team": "Chelsea",
+    "away_team": "Brentford",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3382127648591684,
+      "draw": 0.25944326475769075,
+      "away_win": 0.4023439803172482
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2026-01-17",
+    "home_team": "Sunderland",
+    "away_team": "Crystal Palace",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.34582601663824414,
+      "draw": 0.18189028351441158,
+      "away_win": 0.47228368742971
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-01-17",
+    "home_team": "Tottenham",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8826239754206066,
+      "draw": 0.04315650237182342,
+      "away_win": 0.07421953586696782
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2026-01-17",
+    "home_team": "Leeds",
+    "away_team": "Fulham",
+    "predicted": "D",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3901373557824654,
+      "draw": 0.45282730348886563,
+      "away_win": 0.15703535562983015
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2026-01-17",
+    "home_team": "Nott'm Forest",
+    "away_team": "Arsenal",
+    "predicted": "D",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.2850031551690089,
+      "draw": 0.4232543608231833,
+      "away_win": 0.2917424740737003
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-01-08",
+    "home_team": "Arsenal",
+    "away_team": "Liverpool",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.4794040676476122,
+      "draw": 0.44713012351547793,
+      "away_win": 0.07346580759514645
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-01-07",
+    "home_team": "Bournemouth",
+    "away_team": "Tottenham",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.2815175989371193,
+      "draw": 0.21357467892217266,
+      "away_win": 0.5049077320748154
+    },
+    "score": "3-2"
+  },
+  {
+    "date": "2026-01-07",
+    "home_team": "Brentford",
+    "away_team": "Sunderland",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.46115041527733275,
+      "draw": 0.4411121809097185,
+      "away_win": 0.09773741623058307
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2026-01-07",
+    "home_team": "Everton",
+    "away_team": "Wolves",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6406301897930252,
+      "draw": 0.3055467415514323,
+      "away_win": 0.053823078589649964
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-01-07",
+    "home_team": "Fulham",
+    "away_team": "Chelsea",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6146105662283249,
+      "draw": 0.2510662408481825,
+      "away_win": 0.13432320534112693
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2026-01-07",
+    "home_team": "Man City",
+    "away_team": "Brighton",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8474875891892433,
+      "draw": 0.09992240349300315,
+      "away_win": 0.05259001973538793
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-01-07",
+    "home_team": "Burnley",
+    "away_team": "Man United",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.04418764792283564,
+      "draw": 0.3000854647129053,
+      "away_win": 0.6557269019549794
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2026-01-07",
+    "home_team": "Newcastle",
+    "away_team": "Leeds",
+    "predicted": "D",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.4714657776756263,
+      "draw": 0.4858742158480516,
+      "away_win": 0.042660008959848915
+    },
+    "score": "4-3"
+  },
+  {
+    "date": "2026-01-07",
+    "home_team": "Crystal Palace",
+    "away_team": "Aston Villa",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.19069979016916014,
+      "draw": 0.09877105948873655,
+      "away_win": 0.710529155309157
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-01-06",
+    "home_team": "West Ham",
+    "away_team": "Nott'm Forest",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.21711520972969642,
+      "draw": 0.05252999846592757,
+      "away_win": 0.7303547737988062
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2026-01-04",
+    "home_team": "Man City",
+    "away_team": "Chelsea",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5815165513552277,
+      "draw": 0.04524717375582757,
+      "away_win": 0.3732362717845361
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-01-04",
+    "home_team": "Tottenham",
+    "away_team": "Sunderland",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6111695112562642,
+      "draw": 0.27107771065858727,
+      "away_win": 0.11775278553572915
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-01-04",
+    "home_team": "Fulham",
+    "away_team": "Liverpool",
+    "predicted": "D",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.31550375581607765,
+      "draw": 0.38672601021186165,
+      "away_win": 0.2977702240379532
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2026-01-04",
+    "home_team": "Everton",
+    "away_team": "Brentford",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.19148064403918033,
+      "draw": 0.31086847085068214,
+      "away_win": 0.4976509000112987
+    },
+    "score": "2-4"
+  },
+  {
+    "date": "2026-01-04",
+    "home_team": "Leeds",
+    "away_team": "Man United",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6341809613355261,
+      "draw": 0.20151612807956745,
+      "away_win": 0.16430292051901388
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-01-04",
+    "home_team": "Newcastle",
+    "away_team": "Crystal Palace",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8277116309582716,
+      "draw": 0.13528394337191696,
+      "away_win": 0.03700444181273609
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2026-01-03",
+    "home_team": "Bournemouth",
+    "away_team": "Arsenal",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.2576396326297184,
+      "draw": 0.21104234315275228,
+      "away_win": 0.5313180093163681
+    },
+    "score": "2-3"
+  },
+  {
+    "date": "2026-01-03",
+    "home_team": "Wolves",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6684221477495395,
+      "draw": 0.0762817276812494,
+      "away_win": 0.25529613698684545
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2026-01-03",
+    "home_team": "Brighton",
+    "away_team": "Burnley",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5604424778674669,
+      "draw": 0.4231367310105094,
+      "away_win": 0.016420809748475217
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2026-01-03",
+    "home_team": "Aston Villa",
+    "away_team": "Nott'm Forest",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.4734234114302082,
+      "draw": 0.43547497262204177,
+      "away_win": 0.09110162898626606
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2026-01-01",
+    "home_team": "Brentford",
+    "away_team": "Tottenham",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8892672424425084,
+      "draw": 0.09754506312504274,
+      "away_win": 0.013187695868237889
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-01-01",
+    "home_team": "Sunderland",
+    "away_team": "Man City",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5972052366479569,
+      "draw": 0.08139579314805596,
+      "away_win": 0.3213989826216215
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2026-01-01",
+    "home_team": "Crystal Palace",
+    "away_team": "Fulham",
+    "predicted": "D",
+    "actual": "D",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.3893361047761652,
+      "draw": 0.43499237013557696,
+      "away_win": 0.1756715201212041
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2026-01-01",
+    "home_team": "Liverpool",
+    "away_team": "Leeds",
+    "predicted": "D",
+    "actual": "D",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.05296854303670908,
+      "draw": 0.47764506159577236,
+      "away_win": 0.4693863928839917
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2025-12-30",
+    "home_team": "Man United",
+    "away_team": "Wolves",
+    "predicted": "D",
+    "actual": "D",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.2335733972272145,
+      "draw": 0.7264552443381005,
+      "away_win": 0.03997134198131939
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-12-30",
+    "home_team": "Arsenal",
+    "away_team": "Aston Villa",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.4162076037893512,
+      "draw": 0.35511811094589324,
+      "away_win": 0.22867427533064802
+    },
+    "score": "4-1"
+  },
+  {
+    "date": "2025-12-30",
+    "home_team": "Nott'm Forest",
+    "away_team": "Everton",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5371782559610003,
+      "draw": 0.16949046378136182,
+      "away_win": 0.2933312703235304
+    },
+    "score": "0-2"
+  },
+  {
+    "date": "2025-12-30",
+    "home_team": "Chelsea",
+    "away_team": "Bournemouth",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5928511877277026,
+      "draw": 0.30088545057867866,
+      "away_win": 0.1062633616936187
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2025-12-30",
+    "home_team": "Burnley",
+    "away_team": "Newcastle",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.030134393965795706,
+      "draw": 0.0566565293690283,
+      "away_win": 0.9132090878410469
+    },
+    "score": "1-3"
+  },
+  {
+    "date": "2025-12-30",
+    "home_team": "West Ham",
+    "away_team": "Brighton",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5361738105587721,
+      "draw": 0.2596061343146247,
+      "away_win": 0.20422005015954947
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2025-12-28",
+    "home_team": "Crystal Palace",
+    "away_team": "Tottenham",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5602104988831225,
+      "draw": 0.37202734776775753,
+      "away_win": 0.06776214900294801
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2025-12-28",
+    "home_team": "Sunderland",
+    "away_team": "Leeds",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.7981910671303819,
+      "draw": 0.11273907294195064,
+      "away_win": 0.08906986737824792
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-12-27",
+    "home_team": "Chelsea",
+    "away_team": "Aston Villa",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.013849619777205911,
+      "draw": 0.03260004282385911,
+      "away_win": 0.953550336700443
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2025-12-27",
+    "home_team": "Brentford",
+    "away_team": "Bournemouth",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.12281335724597327,
+      "draw": 0.1292390210041758,
+      "away_win": 0.7479476267169046
+    },
+    "score": "4-1"
+  },
+  {
+    "date": "2025-12-27",
+    "home_team": "Liverpool",
+    "away_team": "Wolves",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5317942756029984,
+      "draw": 0.23287077049724383,
+      "away_win": 0.23533497873502632
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-12-27",
+    "home_team": "Arsenal",
+    "away_team": "Brighton",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.9541350176752887,
+      "draw": 0.028968749071377958,
+      "away_win": 0.016896237289064395
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-12-27",
+    "home_team": "West Ham",
+    "away_team": "Fulham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6505343992939947,
+      "draw": 0.22785704981612445,
+      "away_win": 0.12160856082398837
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2025-12-27",
+    "home_team": "Burnley",
+    "away_team": "Everton",
+    "predicted": "D",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.12568388875309613,
+      "draw": 0.4669940479114461,
+      "away_win": 0.4073220807201458
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2025-12-27",
+    "home_team": "Nott'm Forest",
+    "away_team": "Man City",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.0366193441041568,
+      "draw": 0.20030076013300882,
+      "away_win": 0.7630798771363829
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2025-12-26",
+    "home_team": "Man United",
+    "away_team": "Newcastle",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.4572665102542781,
+      "draw": 0.1929832743632859,
+      "away_win": 0.3497502104153823
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2025-12-22",
+    "home_team": "Fulham",
+    "away_team": "Nott'm Forest",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.37304947170448255,
+      "draw": 0.13755996216214159,
+      "away_win": 0.48939057110042955
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2025-12-21",
+    "home_team": "Aston Villa",
+    "away_team": "Man United",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5232336900216613,
+      "draw": 0.15094545788166855,
+      "away_win": 0.3258208595472507
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-12-20",
+    "home_team": "Everton",
+    "away_team": "Arsenal",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3449510242935771,
+      "draw": 0.15372133863711257,
+      "away_win": 0.5013276569375252
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2025-12-20",
+    "home_team": "Leeds",
+    "away_team": "Crystal Palace",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.09182448717628798,
+      "draw": 0.18908505336304549,
+      "away_win": 0.7190904544936129
+    },
+    "score": "4-1"
+  },
+  {
+    "date": "2025-12-20",
+    "home_team": "Wolves",
+    "away_team": "Brentford",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.8284609002942825,
+      "draw": 0.05747578954173007,
+      "away_win": 0.11406329898811646
+    },
+    "score": "0-2"
+  },
+  {
+    "date": "2025-12-20",
+    "home_team": "Bournemouth",
+    "away_team": "Burnley",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6316030464658443,
+      "draw": 0.2566773777206695,
+      "away_win": 0.11171958078053983
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-12-20",
+    "home_team": "Brighton",
+    "away_team": "Sunderland",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.08341715639047008,
+      "draw": 0.1330724573884724,
+      "away_win": 0.7835103812540037
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2025-12-20",
+    "home_team": "Newcastle",
+    "away_team": "Chelsea",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.1530710088062871,
+      "draw": 0.05964857975607283,
+      "away_win": 0.787280431305855
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2025-12-20",
+    "home_team": "Man City",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3926525183856886,
+      "draw": 0.3494134601458138,
+      "away_win": 0.2579340413367125
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2025-12-20",
+    "home_team": "Tottenham",
+    "away_team": "Liverpool",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5641298119573465,
+      "draw": 0.3654367724116527,
+      "away_win": 0.07043341687276429
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2025-12-15",
+    "home_team": "Man United",
+    "away_team": "Bournemouth",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3627168544200379,
+      "draw": 0.24887842913987349,
+      "away_win": 0.3884047065059811
+    },
+    "score": "4-4"
+  },
+  {
+    "date": "2025-12-14",
+    "home_team": "Crystal Palace",
+    "away_team": "Man City",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5412801921884606,
+      "draw": 0.11447816126610925,
+      "away_win": 0.34424164157837644
+    },
+    "score": "0-3"
+  },
+  {
+    "date": "2025-12-14",
+    "home_team": "Nott'm Forest",
+    "away_team": "Tottenham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6406465866573438,
+      "draw": 0.1083066493657981,
+      "away_win": 0.2510467391415894
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2025-12-14",
+    "home_team": "Sunderland",
+    "away_team": "Newcastle",
+    "predicted": "D",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.21528778155998882,
+      "draw": 0.6034188220192075,
+      "away_win": 0.18129341380549172
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2025-12-14",
+    "home_team": "West Ham",
+    "away_team": "Aston Villa",
+    "predicted": "D",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.046507713615361046,
+      "draw": 0.6313687218695329,
+      "away_win": 0.3221235707239232
+    },
+    "score": "2-3"
+  },
+  {
+    "date": "2025-12-14",
+    "home_team": "Brentford",
+    "away_team": "Leeds",
+    "predicted": "D",
+    "actual": "D",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.34686781938927974,
+      "draw": 0.4557042200890937,
+      "away_win": 0.19742795058751914
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-12-13",
+    "home_team": "Liverpool",
+    "away_team": "Brighton",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.9383566580630224,
+      "draw": 0.03917046135711766,
+      "away_win": 0.022472887409558898
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-12-13",
+    "home_team": "Chelsea",
+    "away_team": "Everton",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.09834096033247978,
+      "draw": 0.087190394680758,
+      "away_win": 0.8144686400197085
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-12-13",
+    "home_team": "Arsenal",
+    "away_team": "Wolves",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.8379815643631442,
+      "draw": 0.10623224464251269,
+      "away_win": 0.05578621210432147
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-12-13",
+    "home_team": "Burnley",
+    "away_team": "Fulham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5240811302489755,
+      "draw": 0.3063221499282222,
+      "away_win": 0.1695967198228023
+    },
+    "score": "2-3"
+  },
+  {
+    "date": "2025-12-08",
+    "home_team": "Wolves",
+    "away_team": "Man United",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.07214306047841636,
+      "draw": 0.07143519927653848,
+      "away_win": 0.856421734036228
+    },
+    "score": "1-4"
+  },
+  {
+    "date": "2025-12-07",
+    "home_team": "Brighton",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.7489950837035336,
+      "draw": 0.19366935448343114,
+      "away_win": 0.057335564296562176
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-12-07",
+    "home_team": "Fulham",
+    "away_team": "Crystal Palace",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.28743733933153565,
+      "draw": 0.21165096167644645,
+      "away_win": 0.5009116890579105
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2025-12-06",
+    "home_team": "Leeds",
+    "away_team": "Liverpool",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.4160592670332565,
+      "draw": 0.1984998698159364,
+      "away_win": 0.3854408730849146
+    },
+    "score": "3-3"
+  },
+  {
+    "date": "2025-12-06",
+    "home_team": "Tottenham",
+    "away_team": "Brentford",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.8954061614067083,
+      "draw": 0.07757500560991035,
+      "away_win": 0.027018840433961983
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-12-06",
+    "home_team": "Newcastle",
+    "away_team": "Burnley",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.17301052855467489,
+      "draw": 0.3706204498783614,
+      "away_win": 0.4563690165999101
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-12-06",
+    "home_team": "Bournemouth",
+    "away_team": "Chelsea",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.290872794530908,
+      "draw": 0.1334932075987998,
+      "away_win": 0.5756340003538191
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2025-12-06",
+    "home_team": "Everton",
+    "away_team": "Nott'm Forest",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.7033359214411902,
+      "draw": 0.26116475711082615,
+      "away_win": 0.0354993254837148
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2025-12-06",
+    "home_team": "Aston Villa",
+    "away_team": "Arsenal",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.2889797609763601,
+      "draw": 0.07696485677072891,
+      "away_win": 0.6340553661099864
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-12-06",
+    "home_team": "Man City",
+    "away_team": "Sunderland",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.03651865663599785,
+      "draw": 0.11473541894926738,
+      "away_win": 0.8487459171193746
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2025-12-04",
+    "home_team": "Man United",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.7377725342955094,
+      "draw": 0.2054237295557032,
+      "away_win": 0.05680372869820679
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-12-03",
+    "home_team": "Leeds",
+    "away_team": "Chelsea",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.8200251989466962,
+      "draw": 0.1687012015329182,
+      "away_win": 0.0112735985114527
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2025-12-03",
+    "home_team": "Liverpool",
+    "away_team": "Sunderland",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.019729946196488924,
+      "draw": 0.060989768454239264,
+      "away_win": 0.91928026117369
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-12-03",
+    "home_team": "Burnley",
+    "away_team": "Crystal Palace",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.9145765083898997,
+      "draw": 0.07010547128912646,
+      "away_win": 0.015318011162968567
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2025-12-03",
+    "home_team": "Brighton",
+    "away_team": "Aston Villa",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.07113119483754816,
+      "draw": 0.3013648737964516,
+      "away_win": 0.6275039201901293
+    },
+    "score": "3-4"
+  },
+  {
+    "date": "2025-12-03",
+    "home_team": "Wolves",
+    "away_team": "Nott'm Forest",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.587269965569365,
+      "draw": 0.11551039817849541,
+      "away_win": 0.2972196412191934
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2025-12-03",
+    "home_team": "Arsenal",
+    "away_team": "Brentford",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.2668514906775445,
+      "draw": 0.07700365871407791,
+      "away_win": 0.6561448481248507
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-12-02",
+    "home_team": "Newcastle",
+    "away_team": "Tottenham",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8001705038048272,
+      "draw": 0.14304678607294985,
+      "away_win": 0.056782712605749734
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2025-12-02",
+    "home_team": "Bournemouth",
+    "away_team": "Everton",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8555522778283874,
+      "draw": 0.05225577481083826,
+      "away_win": 0.09219195729488183
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2025-12-02",
+    "home_team": "Fulham",
+    "away_team": "Man City",
+    "predicted": "D",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.1191633155670137,
+      "draw": 0.6267304293776322,
+      "away_win": 0.25410623767066604
+    },
+    "score": "4-5"
+  },
+  {
+    "date": "2025-11-30",
+    "home_team": "Chelsea",
+    "away_team": "Arsenal",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.09360521865036457,
+      "draw": 0.18774743521811899,
+      "away_win": 0.7186473212962478
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-11-30",
+    "home_team": "Crystal Palace",
+    "away_team": "Man United",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.7449580499617295,
+      "draw": 0.23088353102130207,
+      "away_win": 0.02415841901696839
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2025-11-30",
+    "home_team": "Nott'm Forest",
+    "away_team": "Brighton",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.595410172265252,
+      "draw": 0.09823706205009523,
+      "away_win": 0.30635276816817963
+    },
+    "score": "0-2"
+  },
+  {
+    "date": "2025-11-30",
+    "home_team": "Aston Villa",
+    "away_team": "Wolves",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6973697551121528,
+      "draw": 0.14839897874215094,
+      "away_win": 0.1542312810468574
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2025-11-30",
+    "home_team": "West Ham",
+    "away_team": "Liverpool",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.3317628723552326,
+      "draw": 0.15272151723950758,
+      "away_win": 0.5155156153723135
+    },
+    "score": "0-2"
+  },
+  {
+    "date": "2025-11-29",
+    "home_team": "Brentford",
+    "away_team": "Burnley",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.32012061105732026,
+      "draw": 0.10413836076923515,
+      "away_win": 0.5757410430746058
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2025-11-29",
+    "home_team": "Man City",
+    "away_team": "Leeds",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.44022831035980553,
+      "draw": 0.14661420616777693,
+      "away_win": 0.4131574735383101
+    },
+    "score": "3-2"
+  },
+  {
+    "date": "2025-11-29",
+    "home_team": "Sunderland",
+    "away_team": "Bournemouth",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5267480210628489,
+      "draw": 0.10146388500495834,
+      "away_win": 0.3717880914486658
+    },
+    "score": "3-2"
+  },
+  {
+    "date": "2025-11-29",
+    "home_team": "Everton",
+    "away_team": "Newcastle",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.18999940002414914,
+      "draw": 0.31598753250892536,
+      "away_win": 0.4940130749175062
+    },
+    "score": "1-4"
+  },
+  {
+    "date": "2025-11-29",
+    "home_team": "Tottenham",
+    "away_team": "Fulham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.8460125263640578,
+      "draw": 0.04149170745092396,
+      "away_win": 0.11249576742678163
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2025-11-24",
+    "home_team": "Man United",
+    "away_team": "Everton",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.45538061101767474,
+      "draw": 0.4404804962028499,
+      "away_win": 0.10413889402123881
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2025-11-23",
+    "home_team": "Leeds",
+    "away_team": "Aston Villa",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.0621584844928267,
+      "draw": 0.11846161919309041,
+      "away_win": 0.8193798820338034
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2025-11-23",
+    "home_team": "Arsenal",
+    "away_team": "Tottenham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.7721575362217906,
+      "draw": 0.12042486003356655,
+      "away_win": 0.1074176111952234
+    },
+    "score": "4-1"
+  },
+  {
+    "date": "2025-11-22",
+    "home_team": "Newcastle",
+    "away_team": "Man City",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3499009458541667,
+      "draw": 0.04027382611340239,
+      "away_win": 0.6098252221340547
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-11-22",
+    "home_team": "Liverpool",
+    "away_team": "Nott'm Forest",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8456149020604947,
+      "draw": 0.09855622280369146,
+      "away_win": 0.055828865822588024
+    },
+    "score": "0-3"
+  },
+  {
+    "date": "2025-11-22",
+    "home_team": "Wolves",
+    "away_team": "Crystal Palace",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.03586279829175185,
+      "draw": 0.3258743313595035,
+      "away_win": 0.6382628746949166
+    },
+    "score": "0-2"
+  },
+  {
+    "date": "2025-11-22",
+    "home_team": "Brighton",
+    "away_team": "Brentford",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.45815664015365604,
+      "draw": 0.1591436040719496,
+      "away_win": 0.3826997408732331
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-11-22",
+    "home_team": "Bournemouth",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.7970378210084529,
+      "draw": 0.15666390177731118,
+      "away_win": 0.046298258587784406
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2025-11-22",
+    "home_team": "Fulham",
+    "away_team": "Sunderland",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.34985558684054924,
+      "draw": 0.1594361035827569,
+      "away_win": 0.49070831951080135
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2025-11-22",
+    "home_team": "Burnley",
+    "away_team": "Chelsea",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.029300819177732935,
+      "draw": 0.1931253149277171,
+      "away_win": 0.7775738764495391
+    },
+    "score": "0-2"
+  },
+  {
+    "date": "2025-11-09",
+    "home_team": "Nott'm Forest",
+    "away_team": "Leeds",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.2534959985951919,
+      "draw": 0.07630258307839725,
+      "away_win": 0.6702014046670132
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2025-11-09",
+    "home_team": "Crystal Palace",
+    "away_team": "Brighton",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6686824949530541,
+      "draw": 0.22490942667970204,
+      "away_win": 0.10640807960900729
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2025-11-09",
+    "home_team": "Man City",
+    "away_team": "Liverpool",
+    "predicted": "D",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.41993013982732136,
+      "draw": 0.5094061580258403,
+      "away_win": 0.07066370711389205
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2025-11-09",
+    "home_team": "Aston Villa",
+    "away_team": "Bournemouth",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.9315345573882602,
+      "draw": 0.031190718548615912,
+      "away_win": 0.03727471288725293
+    },
+    "score": "4-0"
+  },
+  {
+    "date": "2025-11-09",
+    "home_team": "Brentford",
+    "away_team": "Newcastle",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5610259505863221,
+      "draw": 0.14043136491179325,
+      "away_win": 0.2985426696007234
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2025-11-08",
+    "home_team": "Sunderland",
+    "away_team": "Arsenal",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5222113490244713,
+      "draw": 0.3714404781305362,
+      "away_win": 0.1063481666361753
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2025-11-08",
+    "home_team": "Chelsea",
+    "away_team": "Wolves",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5375710071883035,
+      "draw": 0.2638967288818231,
+      "away_win": 0.1985322688969271
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2025-11-08",
+    "home_team": "Everton",
+    "away_team": "Fulham",
+    "predicted": "D",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.2944267916317814,
+      "draw": 0.45902481842085247,
+      "away_win": 0.2465483998814736
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-11-08",
+    "home_team": "Tottenham",
+    "away_team": "Man United",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.1935189567789013,
+      "draw": 0.11126060629410554,
+      "away_win": 0.6952204319599394
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2025-11-08",
+    "home_team": "West Ham",
+    "away_team": "Burnley",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5285611628406325,
+      "draw": 0.3823241406849444,
+      "away_win": 0.08911469150736934
+    },
+    "score": "3-2"
+  },
+  {
+    "date": "2025-11-03",
+    "home_team": "Sunderland",
+    "away_team": "Everton",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6159314078208679,
+      "draw": 0.09432100456901926,
+      "away_win": 0.28974759754422036
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-11-02",
+    "home_team": "Man City",
+    "away_team": "Bournemouth",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.8705814849691703,
+      "draw": 0.1119662314564543,
+      "away_win": 0.017452267974722147
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2025-11-02",
+    "home_team": "West Ham",
+    "away_team": "Newcastle",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.37068017495542094,
+      "draw": 0.12871060555083075,
+      "away_win": 0.5006092219772752
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2025-11-01",
+    "home_team": "Liverpool",
+    "away_team": "Aston Villa",
+    "predicted": "D",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.19867148131424384,
+      "draw": 0.7532297106789373,
+      "away_win": 0.04809879807271139
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-11-01",
+    "home_team": "Tottenham",
+    "away_team": "Chelsea",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.2692686055983409,
+      "draw": 0.34453795851584545,
+      "away_win": 0.3861934507869748
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2025-11-01",
+    "home_team": "Burnley",
+    "away_team": "Arsenal",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5835892103563286,
+      "draw": 0.17081900276405157,
+      "away_win": 0.24559178191256606
+    },
+    "score": "0-2"
+  },
+  {
+    "date": "2025-11-01",
+    "home_team": "Fulham",
+    "away_team": "Wolves",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.48750475116438236,
+      "draw": 0.3865978577384721,
+      "away_win": 0.1258974022730164
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2025-11-01",
+    "home_team": "Crystal Palace",
+    "away_team": "Brentford",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.11696238918800668,
+      "draw": 0.05212004273081211,
+      "away_win": 0.8309175767735252
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-11-01",
+    "home_team": "Brighton",
+    "away_team": "Leeds",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.46239988594512277,
+      "draw": 0.1409527182751766,
+      "away_win": 0.3966474032302813
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2025-11-01",
+    "home_team": "Nott'm Forest",
+    "away_team": "Man United",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.7111240398872196,
+      "draw": 0.17073549194749507,
+      "away_win": 0.11814048554997346
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2025-10-26",
+    "home_team": "Everton",
+    "away_team": "Tottenham",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.46955932418492247,
+      "draw": 0.21578656456189116,
+      "away_win": 0.31465410131907895
+    },
+    "score": "0-3"
+  },
+  {
+    "date": "2025-10-26",
+    "home_team": "Bournemouth",
+    "away_team": "Nott'm Forest",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.23207331314935975,
+      "draw": 0.0723809502597574,
+      "away_win": 0.6955457334864743
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-10-26",
+    "home_team": "Wolves",
+    "away_team": "Burnley",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6648103911466888,
+      "draw": 0.14565381140034706,
+      "away_win": 0.1895358123541253
+    },
+    "score": "2-3"
+  },
+  {
+    "date": "2025-10-26",
+    "home_team": "Aston Villa",
+    "away_team": "Man City",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.2720156449850401,
+      "draw": 0.11856342211066177,
+      "away_win": 0.6094209204866637
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2025-10-26",
+    "home_team": "Arsenal",
+    "away_team": "Crystal Palace",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.7188414093056332,
+      "draw": 0.24447855188302636,
+      "away_win": 0.03668002732502874
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2025-10-25",
+    "home_team": "Brentford",
+    "away_team": "Liverpool",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.19175350560914883,
+      "draw": 0.12369024202219714,
+      "away_win": 0.684556252368654
+    },
+    "score": "3-2"
+  },
+  {
+    "date": "2025-10-25",
+    "home_team": "Chelsea",
+    "away_team": "Sunderland",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5507099754465664,
+      "draw": 0.22498189884608757,
+      "away_win": 0.22430812570734604
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2025-10-25",
+    "home_team": "Newcastle",
+    "away_team": "Fulham",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3337909625894599,
+      "draw": 0.20950952012811,
+      "away_win": 0.45669953218359133
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-10-25",
+    "home_team": "Man United",
+    "away_team": "Brighton",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5579161926979159,
+      "draw": 0.24783852943014073,
+      "away_win": 0.19424528283899714
+    },
+    "score": "4-2"
+  },
+  {
+    "date": "2025-10-24",
+    "home_team": "Leeds",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.43748636615008757,
+      "draw": 0.2131399024618353,
+      "away_win": 0.34937373138807715
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-10-20",
+    "home_team": "West Ham",
+    "away_team": "Brentford",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.33662611520647445,
+      "draw": 0.29287719832185977,
+      "away_win": 0.3704966864716657
+    },
+    "score": "0-2"
+  },
+  {
+    "date": "2025-10-19",
+    "home_team": "Liverpool",
+    "away_team": "Man United",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.7147930773117647,
+      "draw": 0.15847191051944765,
+      "away_win": 0.12673500968526097
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2025-10-19",
+    "home_team": "Tottenham",
+    "away_team": "Aston Villa",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.19483609365278176,
+      "draw": 0.05739026983313055,
+      "away_win": 0.7477736551405392
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2025-10-18",
+    "home_team": "Nott'm Forest",
+    "away_team": "Chelsea",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.9195474010156346,
+      "draw": 0.05499109762956315,
+      "away_win": 0.02546149918171628
+    },
+    "score": "0-3"
+  },
+  {
+    "date": "2025-10-18",
+    "home_team": "Brighton",
+    "away_team": "Newcastle",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6761529309115506,
+      "draw": 0.23537223309692198,
+      "away_win": 0.08847483971681769
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-10-18",
+    "home_team": "Burnley",
+    "away_team": "Leeds",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.7980808961086178,
+      "draw": 0.1364698501086337,
+      "away_win": 0.06544924509040448
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-10-18",
+    "home_team": "Crystal Palace",
+    "away_team": "Bournemouth",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.29660750639231426,
+      "draw": 0.2946735549445403,
+      "away_win": 0.408718928729038
+    },
+    "score": "3-3"
+  },
+  {
+    "date": "2025-10-18",
+    "home_team": "Man City",
+    "away_team": "Everton",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.24181405667364456,
+      "draw": 0.06505274928353683,
+      "away_win": 0.6931331977681089
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-10-18",
+    "home_team": "Sunderland",
+    "away_team": "Wolves",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6662440316475217,
+      "draw": 0.049805947440535986,
+      "away_win": 0.2839500162553294
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-10-18",
+    "home_team": "Fulham",
+    "away_team": "Arsenal",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.525976434124094,
+      "draw": 0.13429547484054571,
+      "away_win": 0.33972809600241405
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2025-10-05",
+    "home_team": "Newcastle",
+    "away_team": "Nott'm Forest",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5296010300395895,
+      "draw": 0.16364977384107862,
+      "away_win": 0.3067492209546006
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-10-05",
+    "home_team": "Brentford",
+    "away_team": "Man City",
+    "predicted": "D",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.1907590488092802,
+      "draw": 0.46228728700765975,
+      "away_win": 0.3469536741171675
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2025-10-05",
+    "home_team": "Aston Villa",
+    "away_team": "Burnley",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.8996689511559706,
+      "draw": 0.06723423407804766,
+      "away_win": 0.033096806694519525
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-10-05",
+    "home_team": "Everton",
+    "away_team": "Crystal Palace",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.40813136012876045,
+      "draw": 0.2419085669242803,
+      "away_win": 0.3499600530787443
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-10-05",
+    "home_team": "Wolves",
+    "away_team": "Brighton",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.05520704614064611,
+      "draw": 0.08717504440659081,
+      "away_win": 0.8576178957933652
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-10-04",
+    "home_team": "Leeds",
+    "away_team": "Tottenham",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3155754394795338,
+      "draw": 0.08660415480730861,
+      "away_win": 0.5978204019878672
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2025-10-04",
+    "home_team": "Arsenal",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.4484342996333924,
+      "draw": 0.3190862245457067,
+      "away_win": 0.23247949072206212
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-10-04",
+    "home_team": "Man United",
+    "away_team": "Sunderland",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.08159658448203926,
+      "draw": 0.06768592381377948,
+      "away_win": 0.8507175047426973
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-10-04",
+    "home_team": "Chelsea",
+    "away_team": "Liverpool",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.7218936902807253,
+      "draw": 0.14402455644632464,
+      "away_win": 0.13408175078942322
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-10-03",
+    "home_team": "Bournemouth",
+    "away_team": "Fulham",
+    "predicted": "D",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.37024479138779004,
+      "draw": 0.4595491092022182,
+      "away_win": 0.170206094442938
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2025-09-29",
+    "home_team": "Everton",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.8073401620582041,
+      "draw": 0.10625584369215534,
+      "away_win": 0.08640400045845775
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-09-28",
+    "home_team": "Aston Villa",
+    "away_team": "Fulham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.793311173434691,
+      "draw": 0.1245466238089032,
+      "away_win": 0.08214219033877142
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2025-09-28",
+    "home_team": "Newcastle",
+    "away_team": "Arsenal",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.13931828103164498,
+      "draw": 0.07860066766432948,
+      "away_win": 0.7820810463369718
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2025-09-27",
+    "home_team": "Brentford",
+    "away_team": "Man United",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6622321765129547,
+      "draw": 0.29167963004842734,
+      "away_win": 0.046088189092445886
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2025-09-27",
+    "home_team": "Chelsea",
+    "away_team": "Brighton",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.7953988388722572,
+      "draw": 0.07051955476307122,
+      "away_win": 0.1340816150570156
+    },
+    "score": "1-3"
+  },
+  {
+    "date": "2025-09-27",
+    "home_team": "Crystal Palace",
+    "away_team": "Liverpool",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.08266003297763981,
+      "draw": 0.06341480393789652,
+      "away_win": 0.8539251891614957
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-09-27",
+    "home_team": "Leeds",
+    "away_team": "Bournemouth",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.2087855092012453,
+      "draw": 0.17023615477346019,
+      "away_win": 0.6209783409923483
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2025-09-27",
+    "home_team": "Man City",
+    "away_team": "Burnley",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5710153439398976,
+      "draw": 0.30664142198438415,
+      "away_win": 0.12234323904277193
+    },
+    "score": "5-1"
+  },
+  {
+    "date": "2025-09-27",
+    "home_team": "Tottenham",
+    "away_team": "Wolves",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.25733755789759555,
+      "draw": 0.12114473090954891,
+      "away_win": 0.6215177161599093
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-09-27",
+    "home_team": "Nott'm Forest",
+    "away_team": "Sunderland",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.5442704435744893,
+      "draw": 0.16604768046148236,
+      "away_win": 0.289681880931082
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2025-09-21",
+    "home_team": "Bournemouth",
+    "away_team": "Newcastle",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.1702839900144476,
+      "draw": 0.06175557127509964,
+      "away_win": 0.7679604474027967
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2025-09-21",
+    "home_team": "Sunderland",
+    "away_team": "Aston Villa",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.13683965131852036,
+      "draw": 0.04826504711678717,
+      "away_win": 0.8148953006333698
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-09-21",
+    "home_team": "Arsenal",
+    "away_team": "Man City",
+    "predicted": "D",
+    "actual": "D",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.3139017777325404,
+      "draw": 0.6524257210897743,
+      "away_win": 0.033672515768405714
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-09-20",
+    "home_team": "Brighton",
+    "away_team": "Tottenham",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3462634440764601,
+      "draw": 0.12379968624572986,
+      "away_win": 0.5299368771283907
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2025-09-20",
+    "home_team": "Liverpool",
+    "away_team": "Everton",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.6984517273082848,
+      "draw": 0.2737236999877535,
+      "away_win": 0.02782456680558534
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-09-20",
+    "home_team": "West Ham",
+    "away_team": "Crystal Palace",
+    "predicted": "D",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.19408826457157533,
+      "draw": 0.4446502217609379,
+      "away_win": 0.36126152856864796
+    },
+    "score": "1-2"
+  },
+  {
+    "date": "2025-09-20",
+    "home_team": "Wolves",
+    "away_team": "Leeds",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5708081311047962,
+      "draw": 0.18115498633609164,
+      "away_win": 0.24803689746027333
+    },
+    "score": "1-3"
+  },
+  {
+    "date": "2025-09-20",
+    "home_team": "Fulham",
+    "away_team": "Brentford",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.46317574892430624,
+      "draw": 0.30107342190708924,
+      "away_win": 0.23575081923449703
+    },
+    "score": "3-1"
+  },
+  {
+    "date": "2025-09-20",
+    "home_team": "Man United",
+    "away_team": "Chelsea",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.33105665810025436,
+      "draw": 0.14693654588677604,
+      "away_win": 0.5220067811118084
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-09-20",
+    "home_team": "Burnley",
+    "away_team": "Nott'm Forest",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.057925477374637185,
+      "draw": 0.16886726146520625,
+      "away_win": 0.7732072673689737
+    },
+    "score": "1-1"
+  },
+  {
+    "date": "2025-09-14",
+    "home_team": "Burnley",
+    "away_team": "Liverpool",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.627722056079667,
+      "draw": 0.29295426658586005,
+      "away_win": 0.07932366243331172
+    },
+    "score": "0-1"
+  },
+  {
+    "date": "2025-09-14",
+    "home_team": "Man City",
+    "away_team": "Man United",
+    "predicted": "A",
+    "actual": "A",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.024112137429446345,
+      "draw": 0.03619784562885058,
+      "away_win": 0.9396900101120043
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2025-09-13",
+    "home_team": "Brentford",
+    "away_team": "Chelsea",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.8078340738281861,
+      "draw": 0.10170267147667326,
+      "away_win": 0.09046327953040934
+    },
+    "score": "2-2"
+  },
+  {
+    "date": "2025-09-13",
+    "home_team": "West Ham",
+    "away_team": "Tottenham",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.2659577008178364,
+      "draw": 0.1437080800163487,
+      "away_win": 0.5903341992976
+    },
+    "score": "0-3"
+  },
+  {
+    "date": "2025-09-13",
+    "home_team": "Newcastle",
+    "away_team": "Wolves",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.4668363934858692,
+      "draw": 0.4630584455935281,
+      "away_win": 0.0701051745800005
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2025-09-13",
+    "home_team": "Bournemouth",
+    "away_team": "Brighton",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.7121904802649519,
+      "draw": 0.23321778983537378,
+      "away_win": 0.054591726174384125
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-09-13",
+    "home_team": "Crystal Palace",
+    "away_team": "Sunderland",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.24294611637969035,
+      "draw": 0.05538209038366407,
+      "away_win": 0.7016718031707531
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2025-09-13",
+    "home_team": "Everton",
+    "away_team": "Aston Villa",
+    "predicted": "H",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.7573748169284373,
+      "draw": 0.16235948718863014,
+      "away_win": 0.08026570705880338
+    },
+    "score": "0-0"
+  },
+  {
+    "date": "2025-09-13",
+    "home_team": "Fulham",
+    "away_team": "Leeds",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.22845184450655429,
+      "draw": 0.052861488246872014,
+      "away_win": 0.7186866511036492
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2025-09-13",
+    "home_team": "Arsenal",
+    "away_team": "Nott'm Forest",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.8635664250554012,
+      "draw": 0.08685879238168796,
+      "away_win": 0.04957480305200762
+    },
+    "score": "3-0"
+  },
+  {
+    "date": "2025-08-31",
+    "home_team": "Brighton",
+    "away_team": "Man City",
+    "predicted": "A",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.37717719808771627,
+      "draw": 0.16583242925563116,
+      "away_win": 0.45699038259076
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-08-31",
+    "home_team": "Nott'm Forest",
+    "away_team": "West Ham",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5444253955513743,
+      "draw": 0.19523555343633361,
+      "away_win": 0.26033906591345335
+    },
+    "score": "0-3"
+  },
+  {
+    "date": "2025-08-31",
+    "home_team": "Liverpool",
+    "away_team": "Arsenal",
+    "predicted": "D",
+    "actual": "H",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.3806227398735335,
+      "draw": 0.4563635937482933,
+      "away_win": 0.16301367631228073
+    },
+    "score": "1-0"
+  },
+  {
+    "date": "2025-08-31",
+    "home_team": "Aston Villa",
+    "away_team": "Crystal Palace",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.6476262100716315,
+      "draw": 0.1195988455720181,
+      "away_win": 0.23277494932340415
+    },
+    "score": "0-3"
+  },
+  {
+    "date": "2025-08-30",
+    "home_team": "Man United",
+    "away_team": "Burnley",
+    "predicted": "A",
+    "actual": "D",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.11548174780626398,
+      "draw": 0.3011890531072001,
+      "away_win": 0.5833292040535896
+    },
+    "score": "3-2"
+  },
+  {
+    "date": "2025-08-30",
+    "home_team": "Chelsea",
+    "away_team": "Fulham",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.48620140835986314,
+      "draw": 0.22572532380651614,
+      "away_win": 0.28807328770183566
+    },
+    "score": "2-0"
+  },
+  {
+    "date": "2025-08-30",
+    "home_team": "Sunderland",
+    "away_team": "Brentford",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.44878612566901005,
+      "draw": 0.3578351404472537,
+      "away_win": 0.19337873388373628
+    },
+    "score": "2-1"
+  },
+  {
+    "date": "2025-08-30",
+    "home_team": "Wolves",
+    "away_team": "Everton",
+    "predicted": "H",
+    "actual": "A",
+    "correct": false,
+    "probabilities": {
+      "home_win": 0.5913007039221484,
+      "draw": 0.19967005931908052,
+      "away_win": 0.2090292417258249
+    },
+    "score": "2-3"
+  },
+  {
+    "date": "2025-08-30",
+    "home_team": "Leeds",
+    "away_team": "Newcastle",
+    "predicted": "H",
+    "actual": "H",
+    "correct": true,
+    "probabilities": {
+      "home_win": 0.7155299137936658,
+      "draw": 0.18403840918908965,
+      "away_win": 0.10043168198429821
+    },
+    "score": "0-0"
+  }
+]
